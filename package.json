@@ -1,0 +1,60 @@
+{
+  "name": "shop-icons",
+  "version": "0.1.0",
+  "description": "Line icons for machine shops: cutting tools, holders, machines, stock and workholding.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toolpathguy/shop-icons.git"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "iconify",
+    "react",
+    "cnc",
+    "machining",
+    "machine-shop"
+  ],
+  "files": [
+    "dist",
+    "svg"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./iconify.json": "./dist/iconify.json",
+    "./svg/*": "./svg/*"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "fast-check": "4.11.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
