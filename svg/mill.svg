@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M3 21h18"/>
-  <rect x="15" y="3" width="4" height="18"/>
-  <rect x="6" y="4" width="9" height="5" rx="1"/>
-  <path d="M9.5 9v3h2V9"/>
-  <path d="M10.5 12v3"/>
-  <rect x="4" y="16" width="11" height="2"/>
-  <path d="M6 18v3M13 18v3"/>
+  <rect x="2" y="3" width="20" height="17" rx="1"/>
+  <path d="M17 3v17"/>
+  <rect x="18.5" y="5.5" width="2" height="3"/>
+  <path d="M19.5 11v.01M19.5 13.5v.01"/>
+  <rect x="4" y="5.5" width="11" height="10" rx="1"/>
+  <rect x="8" y="5.5" width="3" height="3"/>
+  <path d="M9.5 8.5v3M6 13.5h7"/>
+  <path d="M4 20v1.5M20 20v1.5"/>
 </svg>

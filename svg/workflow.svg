@@ -2,6 +2,7 @@
   <rect x="3" y="3" width="6" height="6" rx="1"/>
   <rect x="15" y="3" width="6" height="6" rx="1"/>
   <rect x="15" y="15" width="6" height="6" rx="1"/>
-  <path d="M9 6h6M18 9v6"/>
-  <path d="M13 4.5L15 6l-2 1.5M16.5 13L18 15l1.5-2"/>
+  <rect x="3" y="15" width="6" height="6" rx="1"/>
+  <path d="M9 6h6M18 9v6M15 18H9"/>
+  <path d="M13 4.5L15 6l-2 1.5M16.5 13L18 15l1.5-2M11 16.5L9 18l2 1.5"/>
 </svg>
