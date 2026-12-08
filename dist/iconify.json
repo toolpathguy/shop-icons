@@ -2,6 +2,10 @@
   "prefix": "shop",
   "info": {
     "name": "Shop Icons",
+    "author": {
+      "name": "toolpathguy",
+      "url": "https://github.com/toolpathguy/shop-icons"
+    },
     "license": {
       "title": "MIT",
       "spdx": "MIT"

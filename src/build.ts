@@ -90,7 +90,12 @@ ${exports}
 function iconifyJson(icons: Icon[]): string {
   const collection = {
     prefix: 'shop',
-    info: { name: 'Shop Icons', license: { title: 'MIT', spdx: 'MIT' }, height: 24 },
+    info: {
+      name: 'Shop Icons',
+      author: { name: 'toolpathguy', url: 'https://github.com/toolpathguy/shop-icons' },
+      license: { title: 'MIT', spdx: 'MIT' },
+      height: 24
+    },
     width: 24,
     height: 24,
     icons: Object.fromEntries(icons.map((icon) => [icon.name, { body: `<g ${groupAttrs}>${icon.body}</g>` }]))
