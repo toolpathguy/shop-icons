@@ -1,7 +1,8 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { buildOutputs } from '../src/build.ts'
+import { buildOutputs, readmeIcons, updateReadme } from '../src/build.ts'
+import { GROUPS } from '../src/groups.ts'
 import { parseSvg, type Icon } from '../src/icons.ts'
 
 export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -21,5 +22,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     mkdirSync(dirname(target), { recursive: true })
     writeFileSync(target, content)
   }
+  const readmePath = join(root, 'README.md')
+  writeFileSync(readmePath, updateReadme(readFileSync(readmePath, 'utf8'), readmeIcons(GROUPS)))
   console.log(`Built ${icons.length} icons.`)
 }

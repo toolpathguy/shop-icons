@@ -3,7 +3,8 @@ import { join } from 'node:path'
 import fc from 'fast-check'
 import { describe, expect, it } from 'vitest'
 import { loadIcons, root } from '../scripts/build.ts'
-import { buildOutputs } from './build.ts'
+import { buildOutputs, readmeIcons, updateReadme } from './build.ts'
+import { GROUPS } from './groups.ts'
 import { fromComponentName, isIconName, parseSvg, toComponentName } from './icons.ts'
 
 const HEAD =
@@ -51,6 +52,16 @@ describe('the icon set', () => {
   it('has unique component names', () => {
     const names = icons.map((icon) => toComponentName(icon.name))
     expect(new Set(names).size).toBe(names.length)
+  })
+
+  it('puts every icon in exactly one README group', () => {
+    const grouped = GROUPS.flatMap((group) => group.icons)
+    expect([...grouped].sort()).toEqual(icons.map((icon) => icon.name).sort())
+  })
+
+  it('has an up-to-date icon table in README.md', () => {
+    const readme = readFileSync(join(root, 'README.md'), 'utf8').replace(/\r\n/g, '\n')
+    expect(updateReadme(readme, readmeIcons(GROUPS)), 'README icon table is stale; run npm run build').toBe(readme)
   })
 
   it('has committed build output that matches svg/', () => {
