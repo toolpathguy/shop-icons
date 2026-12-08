@@ -64,6 +64,11 @@ describe('the icon set', () => {
     expect(updateReadme(readme, readmeIcons(GROUPS)), 'README icon table is stale; run npm run build').toBe(readme)
   })
 
+  it('gives iconify.json the info fields IconifyJSON requires', () => {
+    const { info } = JSON.parse(buildOutputs(icons)['dist/iconify.json'] ?? '{}')
+    expect(info).toMatchObject({ name: expect.any(String), author: { name: expect.any(String) }, license: { title: expect.any(String) } })
+  })
+
   it('has committed build output that matches svg/', () => {
     for (const [path, content] of Object.entries(buildOutputs(icons))) {
       expect(readFileSync(join(root, path), 'utf8').replace(/\r\n/g, '\n'), `${path} is stale; run npm run build`).toBe(content)
