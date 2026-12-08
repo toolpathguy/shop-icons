@@ -11,7 +11,7 @@ export const icons = {
   "face-mill": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"7\"/><rect x=\"3\" y=\"10\" width=\"18\" height=\"8\" rx=\"1\"/><path d=\"M3 18h3v2H3zM18 18h3v2h-3z\"/>",
   "holder": "<path d=\"M9 2h6l1 5H8z\"/><rect x=\"5\" y=\"7\" width=\"14\" height=\"3\"/><path d=\"M8.5 10h7L14 21h-4z\"/>",
   "insert": "<path d=\"M12 3l8 9-8 9-8-9z\"/><circle cx=\"12\" cy=\"12\" r=\"2.2\"/>",
-  "lathe": "<circle cx=\"12\" cy=\"12\" r=\"9.5\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M10.5 4h3v4.5h-3z\"/><path d=\"M15.78 12.45l3.9 2.25-1.5 2.6-3.9-2.25z\"/><path d=\"M8.22 12.45l-3.9 2.25 1.5 2.6 3.9-2.25z\"/>",
+  "lathe": "<ellipse cx=\"12\" cy=\"10\" rx=\"9\" ry=\"4.5\"/><path d=\"M3 10v5a9 4.5 0 0 0 18 0v-5\"/><ellipse cx=\"12\" cy=\"10\" rx=\"1.5\" ry=\".75\"/><rect x=\"10.75\" y=\"6.25\" width=\"2.5\" height=\"1.5\"/><rect x=\"14.65\" y=\"9.125\" width=\"2.5\" height=\"2\"/><rect x=\"6.85\" y=\"9.125\" width=\"2.5\" height=\"2\"/>",
   "mill": "<rect x=\"2\" y=\"3\" width=\"20\" height=\"17\" rx=\"1\"/><path d=\"M17 3v17\"/><rect x=\"18.5\" y=\"5.5\" width=\"2\" height=\"3\"/><path d=\"M19.5 11v.01M19.5 13.5v.01\"/><rect x=\"4\" y=\"5.5\" width=\"11\" height=\"10\" rx=\"1\"/><rect x=\"8\" y=\"5.5\" width=\"3\" height=\"3\"/><path d=\"M9.5 8.5v3M6 13.5h7\"/><path d=\"M4 20v1.5M20 20v1.5\"/>",
   "stickout": "<path d=\"M7 2h5l1 5H6z\"/><rect x=\"4\" y=\"7\" width=\"11\" height=\"2\"/><path d=\"M7 9h5v4H7z\"/><path d=\"M8 13v8h3v-8\"/><path d=\"M19 13v8M17.5 14.5L19 13l1.5 1.5M17.5 19.5L19 21l1.5-1.5\"/>",
   "stock": "<path d=\"M2 8l4.5-2.25L11 8v5.5l-4.5 2.25L2 13.5z\"/><path d=\"M2 8l4.5 2.25L11 8M6.5 10.25v5.5\"/><ellipse cx=\"14\" cy=\"15\" rx=\"2\" ry=\"4\"/><path d=\"M14 11h6M14 19h6\"/><path d=\"M20 11a2 4 0 0 1 0 8\"/>",
@@ -21,7 +21,7 @@ export const icons = {
   "tools": "<rect x=\"4\" y=\"2\" width=\"5\" height=\"8\"/><path d=\"M4 10v11h5V10\"/><path d=\"M4 14l5-2M4 18l5-2\"/><path d=\"M16 8l5 5-5 5-5-5z\"/><circle cx=\"16\" cy=\"13\" r=\"1.5\"/>",
   "turning-tool": "<rect x=\"2\" y=\"13\" width=\"13\" height=\"6\"/><path d=\"M15 13h7l-5 6h-2z\"/>",
   "workflow": "<rect x=\"3\" y=\"3\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"15\" y=\"3\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"15\" y=\"15\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"3\" y=\"15\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M9 6h6M18 9v6M15 18H9\"/><path d=\"M13 4.5L15 6l-2 1.5M16.5 13L18 15l1.5-2M11 16.5L9 18l2 1.5\"/>",
-  "workholding": "<rect x=\"2\" y=\"17\" width=\"18\" height=\"3\"/><rect x=\"3\" y=\"9\" width=\"4\" height=\"8\"/><rect x=\"14\" y=\"9\" width=\"4\" height=\"8\"/><rect x=\"7\" y=\"12\" width=\"7\" height=\"5\"/><path d=\"M18 13h4M22 10v6\"/>"
+  "workholding": "<rect x=\"2.5\" y=\"2.5\" width=\"19\" height=\"19\" rx=\"1\"/><rect x=\"8\" y=\"8\" width=\"8\" height=\"8\"/><circle cx=\"5.5\" cy=\"5.5\" r=\".8\"/><circle cx=\"18.5\" cy=\"5.5\" r=\".8\"/><circle cx=\"5.5\" cy=\"18.5\" r=\".8\"/><circle cx=\"18.5\" cy=\"18.5\" r=\".8\"/><path d=\"M12 4v4M12 16v4M4 12h4M16 12h4\"/>"
 }
 
 export const iconNames = Object.keys(icons)
