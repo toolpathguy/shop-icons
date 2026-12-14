@@ -7,7 +7,7 @@ export const icons = {
   "bull-nose": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"9\"/><path d=\"M9 11v8a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-8\"/><path d=\"M9 15l6-2.5\"/>",
   "center-drill": "<rect x=\"8\" y=\"2\" width=\"8\" height=\"10\"/><path d=\"M8 12l3 4h2l3-4\"/><path d=\"M11 16v3l1 1.5 1-1.5v-3\"/>",
   "chamfer-mill": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"9\"/><path d=\"M9 11v2M15 11v2\"/><path d=\"M8 13h8l-4 7z\"/>",
-  "coolant": "<path d=\"M9 4s-4.5 5.5-4.5 9a4.5 4.5 0 0 0 9 0C13.5 9.5 9 4 9 4z\"/><path d=\"M17 9s-3 3.7-3 6a3 3 0 0 0 6 0c0-2.3-3-6-3-6z\"/><path d=\"M13 16.5s-1.8 2.2-1.8 3.5a1.8 1.8 0 0 0 3.6 0c0-1.3-1.8-3.5-1.8-3.5z\"/>",
+  "coolant": "<path d=\"M9 4s-4.5 5.5-4.5 9a4.5 4.5 0 0 0 9 0C13.5 9.5 9 4 9 4z\"/><path d=\"M17 9s-3 3.7-3 6a3 3 0 0 0 6 0c0-2.3-3-6-3-6z\"/><path d=\"M17 2.5s-1.8 2.2-1.8 3.5a1.8 1.8 0 0 0 3.6 0c0-1.3-1.8-3.5-1.8-3.5z\"/>",
   "drawing": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1\"/><rect x=\"8\" y=\"7\" width=\"8\" height=\"4\"/><path d=\"M7 15h10M7 13.5v3M17 13.5v3\"/>",
   "drill": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"8\"/><path d=\"M9 10v8l3 4 3-4v-8\"/><path d=\"M9 13l6-2M9 17l6-2\"/>",
   "end-mill": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"9\"/><path d=\"M9 11v10h6V11\"/><path d=\"M9 15l6-2.5M9 19l6-2.5\"/>",
