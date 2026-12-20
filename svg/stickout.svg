@@ -3,5 +3,5 @@
   <rect x="4" y="7" width="11" height="2"/>
   <path d="M7 9h5v4H7z"/>
   <path d="M8 13v8h3v-8"/>
-  <path d="M19 13v8M17.5 14.5L19 13l1.5 1.5M17.5 19.5L19 21l1.5-1.5"/>
+  <path d="M19 12v9M17 14l2-2 2 2M17 19l2 2 2-2"/>
 </svg>
